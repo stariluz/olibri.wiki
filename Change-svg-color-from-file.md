@@ -22,7 +22,7 @@ xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"
 **Example 1:**
 ```css
 .icon {
-    --color-fill: #ffffff;
+    --stari-color-fill: #ffffff;
 }
 ```
 ![Example 1](https://github.com/user-attachments/assets/70555c7a-20b6-48ff-bcd2-5297c3982b7e)
@@ -30,7 +30,7 @@ xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"
 **Example 2:**
 ```css
 .icon {
-    --color-fill: #f6ff00;
+    --stari-color-fill: #f6ff00;
 }
 ```
 ![Example 2](https://github.com/user-attachments/assets/6301e748-667b-4572-a261-df991b1984f9)
