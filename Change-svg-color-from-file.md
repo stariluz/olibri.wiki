@@ -27,8 +27,8 @@ xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"
 ```
 ![Example 1](https://github.com/user-attachments/assets/70555c7a-20b6-48ff-bcd2-5297c3982b7e)
 
+**Example 2:**
 ```css
-**Example 1:**
 .icon {
     --color-fill: #f6ff00;
 }
@@ -37,3 +37,5 @@ xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"
 
 I hope this helps someone, and that some kind soul who knows why it didn't work at first can explain it to us.
 (After some tests I think it had to do with the cache, since even if I refreshed the page completely I saw a previous color, and when browsing, the element reloads to the most current version)
+
+If you have more interest in the context of the project you can check the [file](https://github.com/stariluz/myFacegram/blob/master/templates/header.html) or the [page](https://myfacegram-bohfye0n.b4a.run/).
